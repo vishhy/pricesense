@@ -1,0 +1,5 @@
+Experiment,Best single model,Best MASE,Ensemble MASE,Naive MASE,Ensemble MAPE %,Ensemble skill vs naive %,Ensemble members
+USD/INR daily h=20,Simple exp. smoothing,5.393196511277872,5.402713974986423,5.4074853146853386,0.8202926295247248,0.0989062321483325,"Simple exp. smoothing, Naive (random walk), Auto ARIMA / SARIMA"
+Brent ₹ weekly h=8,Linear AR regression,5.355103350898448,5.543381995948586,6.19510024733507,17.944298335417184,12.770139769066724,"Linear AR regression, Holt-Winters (seasonal), Random Forest"
+Nat gas daily h=20,Moving average,1.0078087633357862,1.089418838782202,1.2930996125963716,7.657709693971617,18.025740428819702,"Moving average, Linear AR regression, Holt (damped trend)"
+Car sales monthly h=6,Auto ARIMA / SARIMA,0.5432078637461651,0.5798591240741154,2.278511945733832,8.729329857481186,72.53308980531278,"Auto ARIMA / SARIMA, Seasonal naive, Gradient Boosting"
